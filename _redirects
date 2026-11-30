@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves slug/index.html natively. No rules needed.
+# Add real cross-domain or legacy-path redirects below only when they exist.
